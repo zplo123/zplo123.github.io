@@ -1,0 +1,18 @@
+@font-face{font-family:"Press Start 2P";src:url(fonts/PressStart2P-Regular.ttf);font-display:swap}
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding:clamp(20px,4vw,48px) max(5vw,16px) 16px;background:linear-gradient(#0003,#000a 45%,#000d),url(img/night.webp) 50% 0/cover fixed #000;color:#f7f1ef;font:700 20px/1.2 "Archivo Narrow","Arial Narrow",Arial,sans-serif;overflow-x:clip}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;width:100%;max-width:720px;margin:0 auto;padding-bottom:32px}
+h1{font:400 clamp(34px,10vw,104px)/1.1 "Press Start 2P",monospace;color:#f2222d;text-shadow:.045em .045em 0 #000;white-space:nowrap}
+main .note{width:100%;margin:clamp(8px,2vw,20px) 0 0;padding:16px 22px;background:#000c;border:1px solid #642a30;text-align:center;text-wrap:balance;font-size:18px;color:#f7f1ef}
+section{width:100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 14px 14px 22px;background:#000c;border:1px solid #642a30}
+h2{font-size:28px}
+p{margin-top:2px;font:400 16px/1.4 Arial,sans-serif;color:#d8cbcc}
+section div{display:flex;gap:8px}
+section a{display:grid;place-items:center;min-width:116px;min-height:48px;padding:6px 18px;border:2px solid #f2222d;background:#f2222d;color:#000;text-decoration:none}
+section a:hover{background:#f7f1ef;border-color:#f7f1ef;color:#000}
+.tip{display:block;width:min(300px,100%);margin-top:20px;border-radius:16px;overflow:hidden}
+.tip:hover{outline:3px solid #f2222d}
+.tip img{display:block;width:100%;height:auto}
+:focus-visible{outline:3px solid #f7f1ef;outline-offset:3px}
+@media(max-width:560px){section{padding:14px}section div{width:100%}section a{flex:1;min-width:0}body{background-attachment:scroll}}
