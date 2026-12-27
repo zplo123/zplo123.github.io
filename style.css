@@ -14,5 +14,6 @@ section a:hover{background:#f7f1ef;border-color:#f7f1ef;color:#000}
 .tip{display:block;width:min(300px,100%);margin-top:20px;border-radius:16px;overflow:hidden}
 .tip:hover{outline:3px solid #f2222d}
 .tip img{display:block;width:100%;height:auto}
+#visits{margin-top:4px;color:#f7f1ef;text-shadow:0 1px 4px #000}
 :focus-visible{outline:3px solid #f7f1ef;outline-offset:3px}
 @media(max-width:560px){section{padding:14px}section div{width:100%}section a{flex:1;min-width:0}body{background-attachment:scroll}}
