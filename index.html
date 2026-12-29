@@ -3,35 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DEADBEAT</title>
-<meta name="description" content="Download DEADBEAT and DEADBEAT Co-op.">
-<meta property="og:title" content="DEADBEAT">
+<title>Deadbeat DAW</title>
+<meta name="description" content="A free, open source music studio for Windows. Drums, synth, piano roll, recording and a full mixer.">
+<meta property="og:title" content="Deadbeat DAW">
+<meta property="og:description" content="A free, open source music studio for Windows.">
 <meta property="og:image" content="https://zplo123.github.io/img/share.jpg">
 <meta property="og:url" content="https://zplo123.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
-<link rel="icon" href="img/icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@700&display=swap">
+<link rel="icon" href="img/skull.svg">
+<link rel="preload" href="fonts/pirata-one-400.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header id="daw">
+  <h1><img src="img/skull.svg" width="96" height="100" alt="">Deadbeat</h1>
+  <p>A free, open source music studio for Windows</p>
+  <nav>
+    <!-- "latest" always follows the newest release, so new builds need no change here -->
+    <a class="go" href="https://github.com/zplo123/deadbeat-daw/releases/latest/download/Deadbeat-DAW-Windows.zip">Download</a>
+    <a href="https://github.com/zplo123/deadbeat-daw">GitHub</a>
+  </nav>
+  <img src="img/playlist.webp" width="1920" height="1010" alt="Deadbeat's playlist, with drums, bass, chords and a lead laid out as a song">
+</header>
 <main>
-  <h1>DEADBEAT</h1>
-  <p class="note">These builds are works in progress. Everything is built from AI. Any bugs or ideas please let me know.</p>
-  <!-- "latest" always follows the newest release, so new builds need no change here -->
   <section>
-    <header><h2>DEADBEAT</h2><p>Solo zombie survival sandbox</p></header>
-    <div><a href="https://github.com/zplo123/zplo123.github.io/releases/latest/download/DEADBEAT-Windows.zip" aria-label="Download DEADBEAT for Windows">Windows</a><a href="https://github.com/zplo123/zplo123.github.io/releases/latest/download/DEADBEAT-Mac.zip" aria-label="Download DEADBEAT for Mac">Mac</a></div>
+    <h2>Drums</h2>
+    <p>Triplets, rolls, swing and patterns by genre. Bring your own samples.</p>
+    <img src="img/drums.webp" width="1399" height="539" loading="lazy" alt="The drum machine, with six rows of steps">
   </section>
   <section>
-    <header><h2>DEADBEAT Co-op</h2><p>Peer to peer multiplayer mode up to 6 players</p></header>
-    <div><a href="https://github.com/zplo123/zplo123.github.io/releases/latest/download/DEADBEAT-Coop-Windows.zip" aria-label="Download DEADBEAT Co-op for Windows">Windows</a><a href="https://github.com/zplo123/zplo123.github.io/releases/latest/download/DEADBEAT-Coop-Mac.zip" aria-label="Download DEADBEAT Co-op for Mac">Mac</a></div>
+    <h2>Synth</h2>
+    <p>Wavetables, graintables, comb filters and a mod matrix.</p>
+    <img src="img/synth.webp" width="1399" height="539" loading="lazy" alt="The synth, with two wavetables, filters, envelopes and LFOs">
   </section>
+  <section>
+    <h2>Notes</h2>
+    <p>A piano roll that can write chords, basslines and melodies in your key.</p>
+    <img src="img/notes.webp" width="1399" height="539" loading="lazy" alt="The piano roll, with a bassline in C minor">
+  </section>
+  <section>
+    <h2>Mixer</h2>
+    <p>More than 30 effects, sidechain, sends and vocal recording with ASIO.</p>
+    <img src="img/mixer.webp" width="1519" height="599" loading="lazy" alt="The mixer, showing every effect you can add">
+  </section>
+</main>
+<footer>
+  <p>Deadbeat is a work in progress, and everything is built with AI. <a href="https://github.com/zplo123/deadbeat-daw/issues">Send bugs and ideas</a></p>
   <a class="tip" href="https://streamelements.com/spaghettisauce123_/tip" target="_blank" rel="noopener"><img src="img/tip.png" width="640" height="200" alt="Tip. Support zplomusic"></a>
   <p id="visits" hidden></p>
-</main>
+</footer>
 <script src="visits.js" defer></script>
 </body>
 </html>
